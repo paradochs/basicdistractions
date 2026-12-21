@@ -97,6 +97,26 @@ a:focus-visible {
   outline-offset: 2px;
 }
 
+.play {
+  margin: 1.25rem 0 0.5rem;
+}
+
+.play a {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 14px;
+  background: var(--link);
+  color: var(--wall);
+  font-size: 19px;
+  font-weight: 750;
+  letter-spacing: -0.015em;
+  text-decoration: none;
+}
+
+.play a:hover {
+  text-decoration: underline;
+}
+
 footer {
   display: flex;
   gap: 0.5rem;

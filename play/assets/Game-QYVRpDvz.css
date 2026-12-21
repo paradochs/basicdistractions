@@ -1,0 +1,1 @@
+.spades{--table-extra:24px}@media (min-width:720px){.spades{--table-extra:calc(24px * var(--u))}}.spades-bid{grid-template-columns:1fr 2fr 1fr}.spades-bid .key:not(.key--main){font-size:18px;font-weight:700}

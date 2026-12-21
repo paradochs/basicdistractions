@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime-P3Pd_6ND.js";var t=e({meta:()=>n}),n={stats:{buckets:[`Par`,`+1`,`+2`,`+3`,`+4`],label:`Wins by presses over the fewest`}};export{t as n,n as t};

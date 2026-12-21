@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime-P3Pd_6ND.js";var t=e({meta:()=>n}),n={stats:{buckets:[`0`,`1-3`,`4-7`,`8+`],label:`Wins by stock cards to spare`}};export{t as n,n as t};

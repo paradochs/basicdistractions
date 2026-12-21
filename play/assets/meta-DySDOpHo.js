@@ -1,0 +1,1 @@
+import{t as e}from"./rolldown-runtime-P3Pd_6ND.js";var t=e({meta:()=>n}),n={stats:{buckets:[`Draw 1`,`Draw 3`],label:`Wins by draw`}};export{t as n,n as t};

@@ -1,0 +1,112 @@
+/* BasicDistractions' support and privacy pages: the app's Day and Night colors, following the device's setting. */
+:root {
+  color-scheme: light dark;
+  --wall: #e4dfd4;
+  --shell: #d5cfc1;
+  --print: #36312a;
+  --print-soft: #575045;
+  --seam: rgb(54 49 42 / 0.16);
+  --link: #8a3f0a;
+  --focus: #b4530c;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.55;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --wall: #120d0b;
+    --shell: #3b2f2a;
+    --print: #e6d5b8;
+    --print-soft: #bda98c;
+    --seam: rgb(240 220 190 / 0.1);
+    --link: #ffb547;
+    --focus: #ffb547;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--wall);
+  color: var(--print);
+}
+
+.masthead,
+main,
+footer {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.masthead {
+  padding-top: 1.5rem;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: inherit;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+main {
+  margin-top: 1.25rem;
+  padding-top: 1.5rem;
+  padding-bottom: 2rem;
+  border-radius: 1.25rem;
+  background: var(--shell);
+}
+
+h1 {
+  margin: 0 0 0.25rem;
+  font-size: 2rem;
+  line-height: 1.2;
+}
+
+h2 {
+  margin: 1.75rem 0 0.5rem;
+  font-size: 1.2rem;
+}
+
+p,
+ul {
+  margin: 0 0 0.75rem;
+}
+
+.meta {
+  color: var(--print-soft);
+}
+
+.lead {
+  font-size: 1.125rem;
+}
+
+a {
+  color: var(--link);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+footer {
+  display: flex;
+  gap: 0.5rem;
+  padding-top: 1.25rem;
+  padding-bottom: 2.5rem;
+  color: var(--print-soft);
+}
+
+@media (max-width: 44rem) {
+  main {
+    margin-inline: 0.75rem;
+  }
+}

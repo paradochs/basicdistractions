@@ -1,1 +1,0 @@
-import{M as e,P as t}from"./index-DgatLJm3.js";function n({rows:n,class:r}){let i=n[0]?.length??0;return e(`svg`,{class:r?`pixel-art ${r}`:`pixel-art`,viewBox:`0 0 ${i} ${n.length}`,fill:`currentColor`,"shape-rendering":`crispEdges`,"aria-hidden":`true`,focusable:`false`,children:t(n).map(t=>e(`rect`,{x:t.x,y:t.y,width:t.w,height:1},`${t.x}-${t.y}`))})}export{n as t};

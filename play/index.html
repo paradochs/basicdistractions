@@ -16,13 +16,29 @@
     <script>
       // Resolve theme, motion, and the layout (Size and Keys) before first paint (mirrors src/app/appearance.ts
       // and src/app/play-settings.ts). Each theme's browser chrome color and tone come from src/core/themes.ts;
-      // src/styles/themes.test.ts keeps them in step.
+      // src/styles/themes.test.ts keeps them in step. The player's own themes (bd:themes) become one stylesheet,
+      // written exactly as src/core/custom-themes.ts writes it, so the one in use paints on the first frame.
       try {
         const THEMES = {"day":["#e4dfd3","light"],"night":["#4b3d36","dark"],"paper":["#f3f2ee","light"],"citrus":["#f8e196","light"],"bubblegum":["#f7cad8","light"],"ocean":["#18344d","dark"],"neon":["#2c1a44","dark"],"phosphor":["#24302a","dark"],"signal":["#dbe3eb","light"],"contrast":["#141414","dark"]};
         const s = JSON.parse(localStorage.getItem('bd:settings') || '{}') || {};
+        const own = JSON.parse(localStorage.getItem('bd:themes') || '[]');
+        let css = '';
+        for (const t of Array.isArray(own) ? own : []) {
+          if (!/^c-[a-z0-9-]+$/.test(t?.id) || !t.tokens) continue;
+          const tone = t.tone === 'dark' ? 'dark' : 'light';
+          css += `[data-theme="${t.id}"][data-theme]{color-scheme:${tone};`;
+          for (const k in t.tokens) if (/^[a-z-]+$/.test(k) && /^[\w #.,/()%-]+$/.test(t.tokens[k])) css += `--${k}:${t.tokens[k]};`;
+          css += '}';
+          THEMES[t.id] = [t.tokens['shell-hi'], tone];
+        }
+        const sheet = document.createElement('style');
+        sheet.id = 'bd-themes';
+        sheet.textContent = css;
+        document.head.append(sheet);
         const dark = matchMedia('(prefers-color-scheme: dark)').matches;
         const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-        const theme = Object.hasOwn(THEMES, s.theme) ? s.theme : dark ? 'night' : 'day';
+        const known = (id, fallback) => (Object.hasOwn(THEMES, id) ? id : fallback);
+        const theme = Object.hasOwn(THEMES, s.theme) ? s.theme : dark ? known(s.night, 'night') : known(s.day, 'day');
         const motion = s.motion === 'less' || s.motion === 'full' ? s.motion : reduce ? 'less' : 'full';
         document.documentElement.setAttribute('data-theme', theme);
         document.documentElement.setAttribute('data-tone', THEMES[theme][1]);
@@ -33,7 +49,7 @@
         if (p.hand === 'left') document.documentElement.setAttribute('data-hand', 'left');
       } catch {}
     </script>
-    <script type="module" crossorigin src="./assets/index-Bf9Rd2Ws.js"></script>
+    <script type="module" crossorigin src="./assets/index-BUxWpyTI.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-BkXE3iRj.css">
   </head>
   <body>

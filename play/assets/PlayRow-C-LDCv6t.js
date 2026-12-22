@@ -1,1 +1,0 @@
-import{c as e,p as t,s as n}from"./ThemePicker-8zwLLbs8.js";import{f as r}from"./share-Ba4wPI1J.js";import{k as i}from"./index-Cf-at3y5.js";function a({name:a,hint:o}){let s=e();return i(r,{spec:t[a],value:s[a],hint:o,onChange:e=>n({[a]:e})})}export{a as t};

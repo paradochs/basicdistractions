@@ -1,0 +1,1 @@
+var e={buckets:[`Easy`,`Medium`,`Hard`,`Expert`],label:`Wins by level`};export{e as t};

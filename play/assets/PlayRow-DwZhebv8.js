@@ -1,1 +1,0 @@
-import{c as e,p as t,s as n}from"./ThemePicker-VB_ooreP.js";import{f as r}from"./share-B2PqpRFn.js";import{k as i}from"./index-DPbSe3lT.js";function a({name:a,hint:o}){let s=e();return i(r,{spec:t[a],value:s[a],hint:o,onChange:e=>n({[a]:e})})}export{a as t};

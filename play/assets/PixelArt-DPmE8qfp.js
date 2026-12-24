@@ -1,1 +1,0 @@
-import{F as e,N as t}from"./index-qTX8BQl3.js";function n({rows:n,class:r}){let i=n[0]?.length??0;return t(`svg`,{class:r?`pixel-art ${r}`:`pixel-art`,viewBox:`0 0 ${i} ${n.length}`,fill:`currentColor`,"shape-rendering":`crispEdges`,"aria-hidden":`true`,focusable:`false`,children:e(n).map(e=>t(`rect`,{x:e.x,y:e.y,width:e.w,height:1},`${e.x}-${e.y}`))})}export{n as t};

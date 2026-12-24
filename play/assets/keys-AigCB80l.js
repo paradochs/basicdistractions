@@ -1,0 +1,1 @@
+function e(e){let t=e;if(typeof t?.closest!=`function`)return!1;let n=t.closest(`dialog`);return n?n.open:t.closest(`input, textarea, select`)!==null}export{e as t};

@@ -1,1 +1,0 @@
-import{a as e,c as t,i as n}from"./play-settings-CnkGEsiZ.js";import{f as r}from"./share-DXbic3f1.js";import{P as i}from"./index-BY5Fy7i8.js";function a({name:a,hint:o}){let s=e();return i(r,{spec:t[a],value:s[a],hint:o,onChange:e=>n({[a]:e})})}export{a as t};

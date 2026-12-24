@@ -1,0 +1,1 @@
+import{H as e,z as t}from"./index-JUAdT1ag.js";var n=`Takes effect on your next puzzle.`;function r(n,r,i,a,o=!1){let s=e(r);t(()=>{if(s.current===r)return;s.current=r;let{game:e}=n;e.status!==`playing`||i(e)||(a&&!a(e.puzzle)?n.start(null):o&&n.start(e.puzzle))},[r])}export{r as n,n as t};

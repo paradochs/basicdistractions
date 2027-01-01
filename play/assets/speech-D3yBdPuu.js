@@ -1,0 +1,1 @@
+import{a as e}from"./Pip-B5ZMEPqX.js";import{n as t}from"./table-DXe3TVG0.js";var n=t=>e(t).toLowerCase();function r(e){let t=e.map(e=>`the ${n(e)}`);return t.length<2?t[0]??`nothing`:`${t.slice(0,-1).join(`, `)}, and ${t.at(-1)}`}var i=(e,n,r=n.replace(/s$/,``))=>e===0?`You ${r}`:`${t[e]} ${n}`;export{n,i as r,r as t};

@@ -1,0 +1,1 @@
+import{t as e}from"./jsxRuntime-DvDxhyek.js";var t={up:[5,0],down:[5,10],left:[0,5],right:[10,5]};function n({dirs:n,joint:r}){return e(`svg`,{class:`path-line`,viewBox:`0 0 10 10`,"aria-hidden":`true`,focusable:`false`,children:[n.map(n=>e(`line`,{x1:5,y1:5,x2:t[n][0],y2:t[n][1]},n)),r&&e(`rect`,{x:3.5,y:3.5,width:3,height:3})]})}export{n as t};

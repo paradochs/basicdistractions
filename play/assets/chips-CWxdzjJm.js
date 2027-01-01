@@ -1,0 +1,1 @@
+import{r as e,t}from"./Token-DGsB_5_R.js";import{t as n}from"./jsxRuntime-DvDxhyek.js";function r({hit:t}){return n(`span`,{class:`peg-chip`,"aria-hidden":`true`,children:n(e,{hit:t})})}function i({values:e}){return n(`span`,{class:`dice-chips`,role:`img`,"aria-label":`Dice ${e.join(`, `)}`,children:e.map((e,r)=>n(t,{value:e},`${r}-${e}`))})}export{r as n,i as t};

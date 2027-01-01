@@ -1,0 +1,1 @@
+function e(e,t,n=2){let r=[];for(let i=0;i<e.length;i+=n){let a=e.slice(i,i+n).flat().reverse();a.length&&r.push({title:t(i/n+1),entries:a})}return r.reverse()}var t=`No moves yet. Each move shows here as it’s made, newest first.`;export{e as n,t};

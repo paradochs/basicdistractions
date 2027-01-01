@@ -1,0 +1,1 @@
+var e={u:`up`,d:`down`,l:`left`,r:`right`};function t(t){let[,n=``,r=``]=/^(\d*)([udlr]*)$/.exec(t===`.`?``:t)??[];return{number:n,dirs:[...r].map(t=>e[t])}}export{t};

@@ -1,0 +1,1 @@
+import{r as e,v as t}from"./Rack-DS3dGLqn.js";import{t as n}from"./jsxRuntime-DvDxhyek.js";function r({tile:r}){let[i,a]=e(r);return n(`span`,{class:`tile-chip`,role:`img`,"aria-label":`Domino ${t(r)}`,children:[n(`span`,{class:`tile-chip__end`,"aria-hidden":`true`,children:i}),n(`span`,{class:`tile-chip__end`,"aria-hidden":`true`,children:a})]})}export{r as t};
